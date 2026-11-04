@@ -118,5 +118,12 @@
   "De standaard PalletRotator draait een lading tot 2000 kg, de EPT-uitvoering tot 1600 kg.": "Le PalletRotator standard fait pivoter une charge allant jusqu’à 2000 kg, la version EPT jusqu’à 1600 kg.",
   "Kan de palletkantelaar ook in een vrieshuis werken?": "Le basculeur de palettes peut-il aussi travailler en entrepôt frigorifique ?",
   "Ja. De PalletRotator werkt bij temperaturen van -25°C tot +40°C en wordt veel gebruikt in vrieshuizen en coldstores.": "Oui. Le PalletRotator fonctionne à des températures de -25°C à +40°C et est très utilisé dans les entrepôts frigorifiques.",
-  "Waarmee belaadt u de palletkantelaar?": "Avec quoi charge-t-on le basculeur de palettes ?"
+  "Waarmee belaadt u de palletkantelaar?": "Avec quoi charge-t-on le retourneur de palettes : chariot élévateur ou transpalette ?",
+  "PalletRotator (Standaard) — Palletkantelaar voor heftruck &amp; reachtruck": "PalletRotator (Standard) — Retourneur de palettes pour chariot élévateur &amp; chariot à mât rétractable",
+  "De standaard PalletRotator palletkantelaar: 2000 kg laadcapaciteit, te beladen met heftruck, reachtruck of elektrische stapelaar. CE-gecertificeerd, optioneel geschikt voor vrieshuis.": "Le retourneur de palettes PalletRotator standard : charge de 2000 kg, à charger avec un chariot élévateur, un chariot à mât rétractable ou un gerbeur électrique. Certifié CE, en option adapté à l’entrepôt frigorifique.",
+  "PalletRotator — de standaard palletkantelaar": "PalletRotator — le retourneur de palettes standard",
+  "PalletRotator EPT — Palletkantelaar voor palletwagen &amp; elektrische pompwagen": "PalletRotator EPT — Retourneur de palettes pour transpalette &amp; transpalette électrique",
+  "De PalletRotator EPT is dé palletkantelaar voor belading zonder heftruck: geschikt voor een handpalletwagen of elektrische pompwagen (EPT). Laadcapaciteit 1600 kg, CE-gecertificeerd.": "Le PalletRotator EPT est le retourneur de palettes pour un chargement sans chariot élévateur : adapté à un transpalette manuel ou électrique (EPT). Charge de 1600 kg, certifié CE.",
+  "PalletRotator EPT — palletkantelaar zonder heftruck": "PalletRotator EPT — retourneur de palettes sans chariot élévateur",
+  "De PalletRotator is dé palletkantelaar (palletwisselaar) voor de foodindustrie: pallets wisselen zonder ompakken, kunststof naar hout wisselen en freezer spacers verwijderen. CE-gecertificeerd, ook geschikt voor vrieshuis (-25°C tot +40°C).": "Le PalletRotator est le retourneur de palettes (changeur de palettes) pour l’industrie alimentaire : changer les palettes sans remballer, passer du plastique au bois et retirer les intercalaires de congélation. Certifié CE, adapté aussi aux entrepôts frigorifiques (-25°C à +40°C)."
 }
