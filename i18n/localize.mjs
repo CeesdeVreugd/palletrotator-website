@@ -5,6 +5,11 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { ROOT, sites, slugs, LANGS, loadMemory, lookup, skipSegment, tagsOk, mapPath, pathFor, jsonLd, listFiles, nlPathOfFile, sitemapXml, robotsTxt } from './lib.mjs';
 import { parse, serialize, process as walk, getAttr } from './html.mjs';
+const PHONE_MAP = [
+  ['+31 (0)488 232 017', '+31 (0)488 411 295'], ['+31488232017', '+31488411295'], ['31488232017', '31488411295'],
+  ['+31 (0)488 412 828', '+31 (0)488 411 295'], ['+31488412828', '+31488411295'], ['31488412828', '31488411295'],
+];
+
 
 const dist = path.join(ROOT, 'dist');
 const strict = process.env.I18N_STRICT === '1';
@@ -67,6 +72,9 @@ for (const lang of LANGS) {
     });
     let html = serialize(tree);
     html = html.split(sites.nl.email).join(site.email);
+    // Telefoonnummer: de NL-bron bevat het Nederlandse nummer; de buitenlandse sites krijgen het buitenlandse nummer (ook in tel:- en WhatsApp-links).
+    // Het oude nummer wordt ook meegenomen voor het geval een oude vertaling uit het vertaalgeheugen het nog bevat.
+    for (const [a, b] of PHONE_MAP) html = html.split(a).join(b);
     fs.writeFileSync(dest, html);
   }
   fs.writeFileSync(path.join(out, 'sitemap.xml'), sitemapXml(lang, pages));

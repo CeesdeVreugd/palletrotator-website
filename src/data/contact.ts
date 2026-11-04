@@ -1,6 +1,6 @@
 // Centrale contactgegevens. WhatsApp-nummer internationaal, zonder + en spaties.
 // Leeg = knop wordt niet getoond.
-export const whatsappNumber = '31488412828';
+export const whatsappNumber = '31488232017';
 
 export type WaLang = 'nl' | 'de' | 'en' | 'fr' | 'it' | 'es';
 
