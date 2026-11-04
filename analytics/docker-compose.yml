@@ -6,6 +6,7 @@ services:
     image: postgres:16-alpine
     container_name: umami-db
     restart: unless-stopped
+    security_opt: [no-new-privileges:true]
     networks: [umami_internal]
     environment:
       POSTGRES_DB: umami
@@ -23,6 +24,7 @@ services:
     image: ghcr.io/umami-software/umami:postgresql-latest
     container_name: umami
     restart: unless-stopped
+    security_opt: [no-new-privileges:true]
     depends_on:
       umami-db:
         condition: service_healthy

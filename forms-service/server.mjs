@@ -44,7 +44,8 @@ const clean = (v, max) => String(v ?? '').replace(/[\u0000-\u001f\u007f]/g, ' ')
 const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 
 function clientIp(req) {
-  const xff = String(req.headers['x-forwarded-for'] || '').split(',')[0].trim();
+  // Laatste adres: dat voegt Nginx Proxy Manager zelf toe. Het eerste adres kan door de bezoeker worden vervalst (omzeilt de limiet).
+  const xff = String(req.headers['x-forwarded-for'] || '').split(',').pop().trim();
   return xff || req.socket.remoteAddress || '0.0.0.0';
 }
 

@@ -4,6 +4,13 @@ Statische marketingsite (Astro) voor de PalletRotator — "Powered by De Vreugd
 Productietechniek". Gebouwd volgens het visuele voorstel, met de echte
 huisstijlkleuren (`#0A0A96` / `#0080FF`) en het echte De Vreugd-beeldmerk.
 
+## V45 (beveiliging)
+- nginx: `server_tokens off`; beveiligingskoppen (nosniff, X-Frame-Options, Referrer-Policy, Permissions-Policy, COOP, Content-Security-Policy) via `security-headers.conf`, in elke location met `add_header` opnieuw ingevoegd. HSTS hoort in Nginx Proxy Manager (zie hieronder). CSP is hier niet in een browser getest: kijk na het live zetten in de console of er iets wordt geblokkeerd (YouTube, Umami, formulieren).
+- Het bezoeker-IP komt nu uit het LAATSTE adres van X-Forwarded-For (door NPM toegevoegd). Het eerste adres kan een bezoeker zelf meesturen en maakte de limiet van 5 aanvragen per uur omzeilbaar (misbruik van de offerte-bevestiging als mailverstuurder).
+- Docker: no-new-privileges op website, forms en Umami; forms-service ook read-only, cap_drop ALL en tmpfs /tmp.
+- Nginx Proxy Manager per host (alle zes de domeinen + stats): Force SSL, HTTP/2, HSTS aan, Block Common Exploits aan.
+- Umami: alleen `/script.js` en `/api/send` publiek; dashboard en rest afschermen (Custom locations/Advanced in NPM met IP-beperking of VPN). Standaard `admin`/`umami` direct wijzigen, image-versie vastzetten i.p.v. `latest`.
+
 ## V44
 - Brochure-aanvraag blijft volledig via Laposta (geen eigen brochuremail vanuit de formulier-service; V43 is teruggedraaid). De brochuremail komt uit de welkomstmail van de Laposta-lijst per taal (`LAPOSTA_LIST_ID_DE` enz.).
 

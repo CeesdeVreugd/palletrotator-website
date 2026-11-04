@@ -24,6 +24,7 @@ RUN node portal-bundle/make.mjs /app/portal-bundle-out
 FROM nginx:1.27-alpine AS run
 
 COPY nginx.conf /etc/nginx/conf.d/default.conf
+COPY security-headers.conf /etc/nginx/conf.d/security-headers.conf
 COPY --from=build /app/dist/nl /usr/share/nginx/html/nl
 COPY --from=build /app/dist/de /usr/share/nginx/html/de
 COPY --from=build /app/dist/en /usr/share/nginx/html/en

@@ -16,6 +16,8 @@ services:
         UMAMI_ID: ${UMAMI_ID:-}
     container_name: palletrotator-website
     restart: unless-stopped
+    security_opt:
+      - no-new-privileges:true
     networks:
       - npm_default
     volumes:
@@ -30,6 +32,13 @@ services:
     build: ./forms-service
     container_name: palletrotator-forms
     restart: unless-stopped
+    read_only: true
+    tmpfs:
+      - /tmp
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
     networks:
       - npm_default
     environment:
