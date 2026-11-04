@@ -1,0 +1,129 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import FaqList from '../components/FaqList.astro';
+import YouTubeEmbed from '../components/YouTubeEmbed.astro';
+
+const title = 'Palletkantelaar: pallets kantelen en wisselen | PalletRotator';
+const description = 'Een palletkantelaar klemt een volle pallet vast en draait of kantelt de lading 90 of 180 graden. Lees hoe de PalletRotator werkt, voor welke lading en welke uitvoering bij u past.';
+
+const steps = [
+  { t: 'Beladen', p: 'De standaard uitvoering belaadt u met een heftruck, reachtruck of stapelaar. De EPT-uitvoering ook met een handpalletwagen of elektrische pompwagen.' },
+  { t: 'Klemmen en draaien', p: 'De machine klemt de lading vast en draait deze 90 of 180 graden.' },
+  { t: 'Wisselen of uitpakken', p: 'Bij 90 graden wisselt u de pallet of pakt u spacers met de hand uit, bij 180 graden wisselt u de pallet meestal met een heftruck of reachtruck.' },
+];
+const faq = [
+  { q: 'Wat is een palletkantelaar?', a: 'Een palletkantelaar is een machine die een beladen pallet vastklemt en 90 of 180 graden draait. Zo kunt u de pallet wisselen of bij de onderkant van de lading komen zonder de producten om te pakken.' },
+  { q: 'Wat is een pallet kantelmachine?', a: 'Dat is een andere naam voor een palletkantelaar. Ook kantelaar voor pallets, palletwisselaar en pallet inverter betekenen hetzelfde.' },
+  { q: 'Draait de palletkantelaar 90 of 180 graden?', a: 'Beide zijn mogelijk. Bij 90 graden wisselt u de pallet of pakt u spacers met de hand uit, bij 180 graden gebeurt het wisselen meestal met een heftruck of reachtruck.' },
+  { q: 'Hoeveel gewicht kan de palletkantelaar aan?', a: 'De standaard PalletRotator draait een lading tot 2000 kg, de EPT-uitvoering tot 1600 kg.' },
+  { q: 'Kan de palletkantelaar ook in een vrieshuis werken?', a: 'Ja. De PalletRotator werkt bij temperaturen van -25°C tot +40°C en wordt veel gebruikt in vrieshuizen en coldstores.' },
+  { q: 'Waarmee belaadt u de palletkantelaar?', a: 'De standaard PalletRotator met een heftruck, reachtruck of elektrische stapelaar. De EPT-uitvoering ook met een handpalletwagen of elektrische pompwagen.' },
+  { q: 'Is de PalletRotator CE-gecertificeerd?', a: 'Ja. Elke PalletRotator wordt geleverd inclusief hekwerk en EG-verklaring.' },
+];
+---
+<BaseLayout title={title} description={description} path="/palletkantelaar/">
+  <section class="dark-band title-band">
+    <img class="title-shape" src="/images/logo-mark-shape.png" alt="" aria-hidden="true" width="1000" height="766" />
+    <div class="wrap title-inner">
+      <nav class="breadcrumb"><a href="/">Home</a> <span>/</span> <span class="current">Palletkantelaar</span></nav>
+      <span class="eyebrow">Palletkantelaar</span>
+      <h1>Palletkantelaar voor volle pallets</h1>
+      <p>Een palletkantelaar, ook wel pallet kantelmachine genoemd, klemt een complete lading vast en draait deze 90 of 180 graden. De PalletRotator doet dat voor een lading tot 2000 kg.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap intro-grid">
+      <div class="intro-copy">
+        <h2>Wat is een palletkantelaar?</h2>
+        <p>Een palletkantelaar is een machine die een beladen pallet vastklemt en kantelt, zodat u de pallet kunt wisselen of bij de onderkant van de lading kunt, zonder de producten om te pakken.</p>
+        <p>Palletkantelaar, kantelaar voor pallets, palletwisselaar en pallet inverter zijn verschillende namen voor hetzelfde soort machine. De PalletRotator is er in een standaard uitvoering en een EPT-uitvoering.</p>
+        <div class="hero-actions">
+          <a href="/offerte-aanvragen/" class="btn btn-primary">Offerte aanvragen</a>
+          <a href="/specificaties/" class="btn btn-outline">Bekijk specificaties</a>
+        </div>
+      </div>
+      <img class="intro-photo" src="/images/foto/palletrotator-k13-ept-pallet-tilted-1600.webp" srcset="/images/foto/palletrotator-k13-ept-pallet-tilted-800.webp 800w, /images/foto/palletrotator-k13-ept-pallet-tilted-1600.webp 1600w" sizes="(max-width: 980px) 100vw, 460px" width="1600" height="1066" alt="PalletRotator met gekantelde pallet in een koude opslagruimte" loading="lazy" decoding="async" />
+    </div>
+  </section>
+
+  <section class="section section-soft">
+    <div class="wrap">
+      <div class="section-head"><h2>Zo kantelt de PalletRotator een pallet</h2></div>
+      <div class="steps">
+        {steps.map((s, i) => (
+          <div class="step"><span class="step-nr">{i + 1}</span><h3>{s.t}</h3><p>{s.p}</p></div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap intro-grid">
+      <div class="intro-copy">
+        <h2>Wanneer gebruikt u een palletkantelaar?</h2>
+        <ul class="check-list">
+          <li>Een beschadigde of vuile pallet vervangen</li>
+          <li>Van een kunststof pallet naar een houten pallet, of andersom</li>
+          <li>Freezer spacers of vriesmatten uitpakken in het vrieshuis</li>
+          <li>Het pallettype aanpassen aan klant- of hygiëne-eisen</li>
+        </ul>
+        <p>Standaard: laadcapaciteit 2000 kg, te beladen met heftruck, reachtruck of stapelaar.</p>
+        <p>EPT: laadcapaciteit 1600 kg, ook te beladen met handpalletwagen of elektrische pompwagen.</p>
+        <div class="hero-actions">
+          <a href="/palletrotator/" class="btn btn-outline">Bekijk PalletRotator</a>
+          <a href="/palletrotator-ept/" class="btn btn-outline">Bekijk PalletRotator EPT</a>
+          <a href="/palletwisselaar/" class="btn btn-outline">Palletwisselaar</a>
+          <a href="/freezer-spacers-verwijderen/" class="btn btn-outline">Freezer spacers verwijderen</a>
+        </div>
+      </div>
+      <div style="flex:0 0 460px; width:460px; max-width:100%;">
+        <YouTubeEmbed id="BkoX3jLHnlA" title="PalletRotator K11 | Palletkantelaar 2.000 KG | De Vreugd" poster="/images/foto/palletrotator-k11-pallet-clamping-1600.webp" />
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-soft">
+    <div class="wrap">
+      <div class="section-head"><h2>Veelgestelde vragen over de palletkantelaar</h2></div>
+      <FaqList items={faq} />
+    </div>
+  </section>
+
+  <section class="cta-band">
+    <div class="wrap cta-inner">
+      <div>
+        <h2 style="color:#fff;">Een palletkantelaar voor uw bedrijf?</h2>
+        <p style="color:#E3EEFF;">Vraag een vrijblijvende offerte of laat u adviseren over de juiste uitvoering.</p>
+      </div>
+      <div style="display:flex; gap:14px;">
+        <a href="/offerte-aanvragen/" class="btn" style="background:var(--navy); border-color:var(--navy); color:#fff;">Offerte aanvragen</a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .intro-grid { display: flex; gap: 56px; align-items: flex-start; }
+  .intro-copy { flex: 1 1 0; display: flex; flex-direction: column; gap: 18px; }
+  .intro-photo { flex: 0 0 460px; border-radius: 14px; width: 460px; height: auto; aspect-ratio: 3 / 2; object-fit: cover; }
+  .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin-top: 8px; }
+  .step { background: #fff; border: 1px solid #DCE3F5; border-radius: 14px; padding: 26px; }
+  .step-nr { display: inline-flex; width: 34px; height: 34px; border-radius: 50%; background: var(--blue); color: #fff; font-weight: 700; align-items: center; justify-content: center; margin-bottom: 14px; }
+  .step h3 { font-size: 18px; margin-bottom: 8px; }
+  .step p { font-size: 14.5px; color: var(--gray); }
+  .check-list { display: flex; flex-direction: column; gap: 10px; margin: 4px 0; }
+  .check-list li { position: relative; padding-left: 26px; font-size: 15px; color: var(--gray); }
+  .check-list li::before {
+    content: ""; position: absolute; left: 0; top: 6px; width: 16px; height: 16px; background: var(--blue);
+    -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6L9 17l-5-5'/%3E%3C/svg%3E") center/contain no-repeat;
+    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6L9 17l-5-5'/%3E%3C/svg%3E") center/contain no-repeat;
+  }
+  .hero-actions { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 6px; }
+  .section-head { margin-bottom: 8px; }
+  @media (max-width: 980px) {
+    .intro-grid { flex-direction: column; }
+    .intro-photo { width: 100%; flex-basis: auto; }
+    .steps { grid-template-columns: 1fr; }
+  }
+</style>
