@@ -4,6 +4,10 @@ Statische marketingsite (Astro) voor de PalletRotator — "Powered by De Vreugd
 Productietechniek". Gebouwd volgens het visuele voorstel, met de echte
 huisstijlkleuren (`#0A0A96` / `#0080FF`) en het echte De Vreugd-beeldmerk.
 
+## V49
+- Duitse site: regionale term "Schnellläufer" (Elektro-Hubwagen) en "Ameise" toegevoegd aan EPT-omschrijving, specificaties en FAQ via i18n/overrides/de.json.
+- Google Ads voorstel (DE): negatieve zoekwoorden schnellläufer, werkzeug, bohrmaschine toevoegen (niet als bod-zoekwoord).
+
 ## V48
 - Zoektermen uit Search Console verwerkt in handgeschreven vertalingen (i18n/overrides): DE Umpalettierer; FR retourneur de palettes pour chariot élévateur; ES volteador de palets para carretilla elevadora; EN pallet inverter machine. Titels, beschrijvingen en H1 van de pagina's Standaard, EPT en homepage; synoniemen op de palletkantelaar-pagina. Bron (NL) ongewijzigd.
 
