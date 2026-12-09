@@ -4,9 +4,15 @@ import PhotoSequence from '../components/PhotoSequence.astro';
 import YouTubeEmbed from '../components/YouTubeEmbed.astro';
 import VersionSwitch from '../components/VersionSwitch.astro';
 import { eptSteps } from '../data/fotoreeks';
+import FaqList from '../components/FaqList.astro';
 
 const title = 'PalletRotator EPT — Palletkantelaar voor palletwagen & elektrische pompwagen';
-const description = 'De PalletRotator EPT is dé palletkantelaar voor belading zonder heftruck: geschikt voor een handpalletwagen of elektrische pompwagen (EPT). Laadcapaciteit 1600 kg, CE-gecertificeerd.';
+const description = 'De PalletRotator EPT is dé EPT-machine en palletkantelaar voor belading zonder heftruck: geschikt voor een handpalletwagen of elektrische pompwagen (EPT). Laadcapaciteit 1600 kg, CE-gecertificeerd.';
+const faq = [
+  { q: 'Wat is een EPT?', a: 'EPT staat voor Electric Pallet Truck: een elektrische pallettruck, ook elektrische pompwagen genoemd. Bij de PalletRotator EPT betekent het dat u de machine kunt beladen met een palletwagen of elektrische pompwagen, zonder heftruck.' },
+  { q: 'Wat is een EPT-machine?', a: 'Een EPT-machine is de PalletRotator EPT: een palletkantelaar met laag klembord en oprit, die u kunt beladen met een EPT of handpalletwagen. De laadcapaciteit is 1600 kg.' },
+  { q: 'Hoe kom ik aan een PalletRotator EPT?', a: 'Vraag een vrijblijvende offerte aan via het offerteformulier of neem telefonisch contact op. Wij adviseren u graag over de uitvoering die bij uw situatie past.' },
+];
 
 import EptUitleg from '../components/EptUitleg.astro';
 ---
@@ -71,6 +77,13 @@ import EptUitleg from '../components/EptUitleg.astro';
       <div style="text-align:center;">
         <a href="/palletrotator/" class="btn btn-primary">Naar PalletRotator (Standaard)</a>
       </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head"><h2>Veelgestelde vragen over de PalletRotator EPT</h2></div>
+      <FaqList items={faq} />
     </div>
   </section>
 

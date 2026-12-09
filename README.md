@@ -4,6 +4,14 @@ Statische marketingsite (Astro) voor de PalletRotator — "Powered by De Vreugd
 Productietechniek". Gebouwd volgens het visuele voorstel, met de echte
 huisstijlkleuren (`#0A0A96` / `#0080FF`) en het echte De Vreugd-beeldmerk.
 
+## V50
+- Zoekdata uit Search Console (3 maanden, alle domeinen) verwerkt.
+- NL `palletrotator-ept`: FAQ (Wat is een EPT? / Wat is een EPT-machine? / Hoe kom ik aan een PalletRotator EPT?) met FAQ-schema; beschrijving met "EPT-machine".
+- NL `palletkantelaar`: synoniemen (pallet kantelmachine, pallet wisselaar, palletkeerder) in intro en FAQ, plus nieuwe FAQ "pallets wisselen of omdraaien zonder ompakken".
+- NL `freezer-spacers-verwijderen`: FAQ "freezer spacer removal machine" (ook DE/EN-zoektermen).
+- Handgeschreven vertalingen DE/EN/FR/IT/ES voor alle nieuwe teksten (o.a. FR enkelvoud "basculeur de palette", IT "gira pallet"/"cambio pallet", ES "máquina EPT", DE "Ameise/Schnellläufer").
+- Aandachtspunten (niet in code): URL-inspectie NL `/palletkantelaar/` en indexering aanvragen; IT-slugs `ribaltatore-pallet` en `ribaltatore-di-pallet` lijken veel op elkaar; backlinks vanaf devreugd-pt.nl, LinkedIn en YouTube.
+
 ## V49
 - Duitse site: regionale term "Schnellläufer" (Elektro-Hubwagen) en "Ameise" toegevoegd aan EPT-omschrijving, specificaties en FAQ via i18n/overrides/de.json.
 - Google Ads voorstel (DE): negatieve zoekwoorden schnellläufer, werkzeug, bohrmaschine toevoegen (niet als bod-zoekwoord).
